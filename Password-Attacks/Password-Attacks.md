@@ -87,4 +87,4 @@ yaqma
 mehdi
 ```
 
-<img src="https://github.com/solcoteh/Full_Tricks/blob/Tricks/John-Rule.PNG" width="1000">
+<img src="John-Rule.PNG" width="1000">
