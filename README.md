@@ -17,6 +17,7 @@ A curated collection of penetration-testing and CTF tricks, payloads, commands, 
 | **Windows** | [cmd.md](Windows/cmd.md), [Powershell-Command.md](Windows/Powershell-Command.md), [icacls.md](Windows/icacls.md) |
 | **Attack & Defense** | [Attack&Defence.md](Attack-Defense/Attack%26Defence.md), [Defense_Tricks.md](Attack-Defense/Defense_Tricks.md) — KoTH tricks, hardening, rootkit removal |
 | **Forensics** | [Forensic.md](Forensic/Forensic.md), [Flag_Finder.md](Forensic/Flag_Finder.md) |
+| **Tools** | [Tools/](Tools/README.md) — companion repositories: [Hash_Fixer](Tools/Hash_Fixer.md), [ssh-Attack-with-id_rsa](Tools/ssh-Attack-with-id_rsa.md), [CAPTCHA](Tools/CAPTCHA.md), [AzaziL_zip-slip_Tool](Tools/AzaziL_zip-slip_Tool.md) |
 
 ## Repository Structure
 
@@ -55,7 +56,13 @@ Full_Tricks/
 ├── Attack-Defense/
 │   ├── Attack&Defence.md
 │   └── Defense_Tricks.md
-└── Forensic/
-    ├── Forensic.md
-    └── Flag_Finder.md
+├── Forensic/
+│   ├── Forensic.md
+│   └── Flag_Finder.md
+└── Tools/
+    ├── README.md
+    ├── Hash_Fixer.md
+    ├── ssh-Attack-with-id_rsa.md
+    ├── CAPTCHA.md
+    └── AzaziL_zip-slip_Tool.md
 ```

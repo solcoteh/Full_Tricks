@@ -88,3 +88,8 @@ mehdi
 ```
 
 <img src="John-Rule.PNG" width="1000">
+
+---------------------------------------------------------------------
+# Related Tools 🅾️
+- [Hash_Fixer](../Tools/Hash_Fixer.md) — repair corrupted hash strings before verification or cracking
+- [ssh-Attack-with-id_rsa](../Tools/ssh-Attack-with-id_rsa.md) — test an `id_rsa` key against a list of SSH usernames
